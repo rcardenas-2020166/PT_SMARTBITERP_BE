@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "yEHSUwXTouSK72Jb0zTEX3UZqkD4V9Fp/Gg92dSXbWY=",
+  "Source": "ExpenseManager.API",
+  "BasePath": "_content/ExpenseManager.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

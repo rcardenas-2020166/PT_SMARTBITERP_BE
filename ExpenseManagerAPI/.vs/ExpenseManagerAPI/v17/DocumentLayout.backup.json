@@ -1,0 +1,647 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManagerAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8B927725-76F6-44D9-BE22-B86EA5E1D66C}|ExpenseManager.API.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanagerapi\\controllers\\expensetypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B927725-76F6-44D9-BE22-B86EA5E1D66C}|ExpenseManager.API.csproj|solutionrelative:controllers\\expensetypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B927725-76F6-44D9-BE22-B86EA5E1D66C}|ExpenseManager.API.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanagerapi\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B927725-76F6-44D9-BE22-B86EA5E1D66C}|ExpenseManager.API.csproj|solutionrelative:controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B927725-76F6-44D9-BE22-B86EA5E1D66C}|ExpenseManager.API.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanagerapi\\controllers\\monetaryfundcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B927725-76F6-44D9-BE22-B86EA5E1D66C}|ExpenseManager.API.csproj|solutionrelative:controllers\\monetaryfundcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B927725-76F6-44D9-BE22-B86EA5E1D66C}|ExpenseManager.API.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanagerapi\\controllers\\depositcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B927725-76F6-44D9-BE22-B86EA5E1D66C}|ExpenseManager.API.csproj|solutionrelative:controllers\\depositcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B927725-76F6-44D9-BE22-B86EA5E1D66C}|ExpenseManager.API.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanagerapi\\controllers\\budgetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B927725-76F6-44D9-BE22-B86EA5E1D66C}|ExpenseManager.API.csproj|solutionrelative:controllers\\budgetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B927725-76F6-44D9-BE22-B86EA5E1D66C}|ExpenseManager.API.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanagerapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B927725-76F6-44D9-BE22-B86EA5E1D66C}|ExpenseManager.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B927725-76F6-44D9-BE22-B86EA5E1D66C}|ExpenseManager.API.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanagerapi\\configuration\\odataconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B927725-76F6-44D9-BE22-B86EA5E1D66C}|ExpenseManager.API.csproj|solutionrelative:configuration\\odataconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CD513FD-E5EB-4395-AF58-03C9FF4C3452}|..\\ExpenseManager.Application\\ExpenseManager.Application.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.application\\service\\maintenance\\expensetypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CD513FD-E5EB-4395-AF58-03C9FF4C3452}|..\\ExpenseManager.Application\\ExpenseManager.Application.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.application\\dto\\movement\\expenseheaderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CD513FD-E5EB-4395-AF58-03C9FF4C3452}|..\\ExpenseManager.Application\\ExpenseManager.Application.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.application\\dto\\movement\\depositdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CD513FD-E5EB-4395-AF58-03C9FF4C3452}|..\\ExpenseManager.Application\\ExpenseManager.Application.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.application\\dto\\movement\\budgetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CD513FD-E5EB-4395-AF58-03C9FF4C3452}|..\\ExpenseManager.Application\\ExpenseManager.Application.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.application\\dto\\maintenance\\monetaryfunddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CD513FD-E5EB-4395-AF58-03C9FF4C3452}|..\\ExpenseManager.Application\\ExpenseManager.Application.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.application\\dto\\maintenance\\expensetypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1E64BB2-E11F-4C2D-97F4-057CB7C2B7A0}|..\\ExpenseManager.Domain\\ExpenseManager.Domain.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.domain\\interfaces\\maintenance\\iexpensetyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1E64BB2-E11F-4C2D-97F4-057CB7C2B7A0}|..\\ExpenseManager.Domain\\ExpenseManager.Domain.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.domain\\interfaces\\maintenance\\imonetaryfundrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1E64BB2-E11F-4C2D-97F4-057CB7C2B7A0}|..\\ExpenseManager.Domain\\ExpenseManager.Domain.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.domain\\entities\\movement\\budget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1E64BB2-E11F-4C2D-97F4-057CB7C2B7A0}|..\\ExpenseManager.Domain\\ExpenseManager.Domain.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.domain\\entities\\maintenance\\monetaryfund.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2B8DEC-3B11-4E8E-A580-273B8EDA2292}|..\\ExpenseManager.Infrastructure\\ExpenseManager.Infrastructure.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.infrastructure\\configuration\\movement\\expenseheaderconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2B8DEC-3B11-4E8E-A580-273B8EDA2292}|..\\ExpenseManager.Infrastructure\\ExpenseManager.Infrastructure.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.infrastructure\\configuration\\movement\\expensedetailconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2B8DEC-3B11-4E8E-A580-273B8EDA2292}|..\\ExpenseManager.Infrastructure\\ExpenseManager.Infrastructure.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.infrastructure\\configuration\\movement\\budgetconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2B8DEC-3B11-4E8E-A580-273B8EDA2292}|..\\ExpenseManager.Infrastructure\\ExpenseManager.Infrastructure.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.infrastructure\\configuration\\maintenance\\monetaryfundconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2B8DEC-3B11-4E8E-A580-273B8EDA2292}|..\\ExpenseManager.Infrastructure\\ExpenseManager.Infrastructure.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.infrastructure\\configuration\\maintenance\\expensetypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2B8DEC-3B11-4E8E-A580-273B8EDA2292}|..\\ExpenseManager.Infrastructure\\ExpenseManager.Infrastructure.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.infrastructure\\data\\expensemanagerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2B8DEC-3B11-4E8E-A580-273B8EDA2292}|..\\ExpenseManager.Infrastructure\\ExpenseManager.Infrastructure.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.infrastructure\\repository\\maintenance\\expensetyperepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2B8DEC-3B11-4E8E-A580-273B8EDA2292}|..\\ExpenseManager.Infrastructure\\ExpenseManager.Infrastructure.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.infrastructure\\repository\\movement\\budgetrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B927725-76F6-44D9-BE22-B86EA5E1D66C}|ExpenseManager.API.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanagerapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8B927725-76F6-44D9-BE22-B86EA5E1D66C}|ExpenseManager.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CD513FD-E5EB-4395-AF58-03C9FF4C3452}|..\\ExpenseManager.Application\\ExpenseManager.Application.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.application\\service\\movement\\expenseheaderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CD513FD-E5EB-4395-AF58-03C9FF4C3452}|..\\ExpenseManager.Application\\ExpenseManager.Application.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.application\\service\\movement\\depositservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CD513FD-E5EB-4395-AF58-03C9FF4C3452}|..\\ExpenseManager.Application\\ExpenseManager.Application.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.application\\service\\movement\\budgetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CD513FD-E5EB-4395-AF58-03C9FF4C3452}|..\\ExpenseManager.Application\\ExpenseManager.Application.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.application\\service\\maintenance\\monetaryfundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1E64BB2-E11F-4C2D-97F4-057CB7C2B7A0}|..\\ExpenseManager.Domain\\ExpenseManager.Domain.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.domain\\interfaces\\movement\\ibudgetrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1E64BB2-E11F-4C2D-97F4-057CB7C2B7A0}|..\\ExpenseManager.Domain\\ExpenseManager.Domain.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.domain\\entities\\maintenance\\expensetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2B8DEC-3B11-4E8E-A580-273B8EDA2292}|..\\ExpenseManager.Infrastructure\\ExpenseManager.Infrastructure.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.infrastructure\\repository\\maintenance\\monetaryfundrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B927725-76F6-44D9-BE22-B86EA5E1D66C}|ExpenseManager.API.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanagerapi\\controllers\\expenseheadercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B927725-76F6-44D9-BE22-B86EA5E1D66C}|ExpenseManager.API.csproj|solutionrelative:controllers\\expenseheadercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CD513FD-E5EB-4395-AF58-03C9FF4C3452}|..\\ExpenseManager.Application\\ExpenseManager.Application.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.application\\service\\reports\\movementreportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2B8DEC-3B11-4E8E-A580-273B8EDA2292}|..\\ExpenseManager.Infrastructure\\ExpenseManager.Infrastructure.csproj|c:\\desarrollo\\expensemanagerpt\\expensemanagerapi\\expensemanager.infrastructure\\repository\\movement\\expenseheaderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 524,
+          "SelectedChildIndex": 31,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MonetaryFundController.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManagerAPI\\Controllers\\MonetaryFundController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MonetaryFundController.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManagerAPI\\Controllers\\MonetaryFundController.cs",
+              "RelativeToolTip": "Controllers\\MonetaryFundController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:53:09.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ExpenseHeaderDto.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\DTO\\Movement\\ExpenseHeaderDto.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Application\\DTO\\Movement\\ExpenseHeaderDto.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\DTO\\Movement\\ExpenseHeaderDto.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Application\\DTO\\Movement\\ExpenseHeaderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:52:26.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DepositDto.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\DTO\\Movement\\DepositDto.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Application\\DTO\\Movement\\DepositDto.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\DTO\\Movement\\DepositDto.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Application\\DTO\\Movement\\DepositDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:52:25.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BudgetDto.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\DTO\\Movement\\BudgetDto.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Application\\DTO\\Movement\\BudgetDto.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\DTO\\Movement\\BudgetDto.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Application\\DTO\\Movement\\BudgetDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:52:25.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MonetaryFundDto.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\DTO\\Maintenance\\MonetaryFundDto.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Application\\DTO\\Maintenance\\MonetaryFundDto.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\DTO\\Maintenance\\MonetaryFundDto.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Application\\DTO\\Maintenance\\MonetaryFundDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:52:24.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ExpenseTypeDto.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\DTO\\Maintenance\\ExpenseTypeDto.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Application\\DTO\\Maintenance\\ExpenseTypeDto.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\DTO\\Maintenance\\ExpenseTypeDto.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Application\\DTO\\Maintenance\\ExpenseTypeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:52:23.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IMonetaryFundRepository.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Domain\\Interfaces\\Maintenance\\IMonetaryFundRepository.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Domain\\Interfaces\\Maintenance\\IMonetaryFundRepository.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Domain\\Interfaces\\Maintenance\\IMonetaryFundRepository.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Domain\\Interfaces\\Maintenance\\IMonetaryFundRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:52:03.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Budget.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Domain\\Entities\\Movement\\Budget.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Domain\\Entities\\Movement\\Budget.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Domain\\Entities\\Movement\\Budget.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Domain\\Entities\\Movement\\Budget.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:51:59.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ExpenseHeaderConfiguration.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Configuration\\Movement\\ExpenseHeaderConfiguration.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Infrastructure\\Configuration\\Movement\\ExpenseHeaderConfiguration.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Configuration\\Movement\\ExpenseHeaderConfiguration.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Infrastructure\\Configuration\\Movement\\ExpenseHeaderConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:51:53.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ExpenseDetailConfiguration.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Configuration\\Movement\\ExpenseDetailConfiguration.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Infrastructure\\Configuration\\Movement\\ExpenseDetailConfiguration.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Configuration\\Movement\\ExpenseDetailConfiguration.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Infrastructure\\Configuration\\Movement\\ExpenseDetailConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:51:52.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MonetaryFundConfiguration.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Configuration\\Maintenance\\MonetaryFundConfiguration.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Infrastructure\\Configuration\\Maintenance\\MonetaryFundConfiguration.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Configuration\\Maintenance\\MonetaryFundConfiguration.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Infrastructure\\Configuration\\Maintenance\\MonetaryFundConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:51:49.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManagerAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManagerAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-22T22:45:32.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BudgetController.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManagerAPI\\Controllers\\BudgetController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BudgetController.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManagerAPI\\Controllers\\BudgetController.cs",
+              "RelativeToolTip": "Controllers\\BudgetController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:45:05.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MonetaryFundService.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\Service\\Maintenance\\MonetaryFundService.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Application\\Service\\Maintenance\\MonetaryFundService.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\Service\\Maintenance\\MonetaryFundService.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Application\\Service\\Maintenance\\MonetaryFundService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:44:56.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ExpenseTypeService.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\Service\\Maintenance\\ExpenseTypeService.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Application\\Service\\Maintenance\\ExpenseTypeService.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\Service\\Maintenance\\ExpenseTypeService.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Application\\Service\\Maintenance\\ExpenseTypeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:44:51.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IBudgetRepository.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Domain\\Interfaces\\Movement\\IBudgetRepository.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Domain\\Interfaces\\Movement\\IBudgetRepository.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Domain\\Interfaces\\Movement\\IBudgetRepository.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Domain\\Interfaces\\Movement\\IBudgetRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:44:36.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IExpenseTypeRepository.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Domain\\Interfaces\\Maintenance\\IExpenseTypeRepository.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Domain\\Interfaces\\Maintenance\\IExpenseTypeRepository.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Domain\\Interfaces\\Maintenance\\IExpenseTypeRepository.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Domain\\Interfaces\\Maintenance\\IExpenseTypeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:44:31.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MonetaryFund.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Domain\\Entities\\Maintenance\\MonetaryFund.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Domain\\Entities\\Maintenance\\MonetaryFund.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Domain\\Entities\\Maintenance\\MonetaryFund.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Domain\\Entities\\Maintenance\\MonetaryFund.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:44:29.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ExpenseType.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Domain\\Entities\\Maintenance\\ExpenseType.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Domain\\Entities\\Maintenance\\ExpenseType.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Domain\\Entities\\Maintenance\\ExpenseType.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Domain\\Entities\\Maintenance\\ExpenseType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:44:27.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MonetaryFundRepository.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Repository\\Maintenance\\MonetaryFundRepository.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Infrastructure\\Repository\\Maintenance\\MonetaryFundRepository.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Repository\\Maintenance\\MonetaryFundRepository.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Infrastructure\\Repository\\Maintenance\\MonetaryFundRepository.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:44:19.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ExpenseTypeRepository .cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Repository\\Maintenance\\ExpenseTypeRepository .cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Infrastructure\\Repository\\Maintenance\\ExpenseTypeRepository .cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Repository\\Maintenance\\ExpenseTypeRepository .cs",
+              "RelativeToolTip": "..\\ExpenseManager.Infrastructure\\Repository\\Maintenance\\ExpenseTypeRepository .cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:44:16.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ExpenseManagerDbContext.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Data\\ExpenseManagerDbContext.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Infrastructure\\Data\\ExpenseManagerDbContext.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Data\\ExpenseManagerDbContext.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Infrastructure\\Data\\ExpenseManagerDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:44:14.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BudgetConfiguration.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Configuration\\Movement\\BudgetConfiguration.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Infrastructure\\Configuration\\Movement\\BudgetConfiguration.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Configuration\\Movement\\BudgetConfiguration.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Infrastructure\\Configuration\\Movement\\BudgetConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:44:13.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ExpenseTypeConfiguration.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Configuration\\Maintenance\\ExpenseTypeConfiguration.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Infrastructure\\Configuration\\Maintenance\\ExpenseTypeConfiguration.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Configuration\\Maintenance\\ExpenseTypeConfiguration.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Infrastructure\\Configuration\\Maintenance\\ExpenseTypeConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:44:07.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExpenseTypeController.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManagerAPI\\Controllers\\ExpenseTypeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ExpenseTypeController.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManagerAPI\\Controllers\\ExpenseTypeController.cs",
+              "RelativeToolTip": "Controllers\\ExpenseTypeController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA1wBYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:20:41.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MovementReportService.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\Service\\Reports\\MovementReportService.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Application\\Service\\Reports\\MovementReportService.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\Service\\Reports\\MovementReportService.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Application\\Service\\Reports\\MovementReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T21:52:22.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ExpenseHeaderRepository.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Repository\\Movement\\ExpenseHeaderRepository.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Infrastructure\\Repository\\Movement\\ExpenseHeaderRepository.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Repository\\Movement\\ExpenseHeaderRepository.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Infrastructure\\Repository\\Movement\\ExpenseHeaderRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T21:51:12.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ODataConfiguration.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManagerAPI\\Configuration\\ODataConfiguration.cs",
+              "RelativeDocumentMoniker": "Configuration\\ODataConfiguration.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManagerAPI\\Configuration\\ODataConfiguration.cs",
+              "RelativeToolTip": "Configuration\\ODataConfiguration.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T21:05:37.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReportController.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManagerAPI\\Controllers\\ReportController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReportController.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManagerAPI\\Controllers\\ReportController.cs",
+              "RelativeToolTip": "Controllers\\ReportController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAB0AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T21:03:24.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ExpenseHeaderService.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\Service\\Movement\\ExpenseHeaderService.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Application\\Service\\Movement\\ExpenseHeaderService.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\Service\\Movement\\ExpenseHeaderService.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Application\\Service\\Movement\\ExpenseHeaderService.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAgwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T20:01:14.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "BudgetService.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\Service\\Movement\\BudgetService.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Application\\Service\\Movement\\BudgetService.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\Service\\Movement\\BudgetService.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Application\\Service\\Movement\\BudgetService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwDcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T19:38:10.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BudgetRepository.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Repository\\Movement\\BudgetRepository.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Infrastructure\\Repository\\Movement\\BudgetRepository.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Infrastructure\\Repository\\Movement\\BudgetRepository.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Infrastructure\\Repository\\Movement\\BudgetRepository.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowF4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T19:11:55.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManagerAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManagerAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T19:11:53.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DepositController.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManagerAPI\\Controllers\\DepositController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DepositController.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManagerAPI\\Controllers\\DepositController.cs",
+              "RelativeToolTip": "Controllers\\DepositController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwDMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T18:16:56.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DepositService.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\Service\\Movement\\DepositService.cs",
+              "RelativeDocumentMoniker": "..\\ExpenseManager.Application\\Service\\Movement\\DepositService.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManager.Application\\Service\\Movement\\DepositService.cs",
+              "RelativeToolTip": "..\\ExpenseManager.Application\\Service\\Movement\\DepositService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T17:57:08.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ExpenseHeaderController.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManagerAPI\\Controllers\\ExpenseHeaderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ExpenseHeaderController.cs",
+              "ToolTip": "C:\\Desarrollo\\ExpenseManagerPT\\ExpenseManagerAPI\\ExpenseManagerAPI\\Controllers\\ExpenseHeaderController.cs",
+              "RelativeToolTip": "Controllers\\ExpenseHeaderController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwC8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T16:43:08.837Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 268,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
